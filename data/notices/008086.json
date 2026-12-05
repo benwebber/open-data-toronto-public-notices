@@ -1,0 +1,77 @@
+{
+  "addressList": [
+    {
+      "city": "Toronto",
+      "country": "Canada",
+      "fullAddress": "224 Wallace Avenue Toronto Ontario",
+      "latitudeCoordinate": "43.662099018",
+      "longitudeCoordinate": "-79.446205893",
+      "postalCode": "M6H 1V7",
+      "province": "Ontario",
+      "streetAddress": "224 Wallace Avenue"
+    },
+    {
+      "city": "Toronto",
+      "country": "Canada",
+      "fullAddress": "258 Wallace Avenue Toronto Ontario",
+      "latitudeCoordinate": "43.661955296",
+      "longitudeCoordinate": "-79.447375712",
+      "postalCode": "M6P 3M9",
+      "province": "Ontario",
+      "streetAddress": "258 Wallace Avenue"
+    },
+    {
+      "city": "Toronto",
+      "country": "Canada",
+      "fullAddress": "80 Ward Street Toronto Ontario",
+      "latitudeCoordinate": "43.664090737",
+      "longitudeCoordinate": "-79.44714958",
+      "postalCode": "M6H 4A6",
+      "province": "Ontario",
+      "streetAddress": "80 Ward Street"
+    },
+    {
+      "city": "Toronto",
+      "country": "Canada",
+      "fullAddress": "90  Ward Street Toronto Ontario",
+      "latitudeCoordinate": "43.664693029364294",
+      "longitudeCoordinate": "-79.44710909999999",
+      "province": "Ontario",
+      "streetAddress": "90  Ward Street"
+    }
+  ],
+  "backgroundInformationList": [
+    {
+      "description": "Notice of Application - Under the Planning Act - 224-258 Wallace Avenue and 80-90 Ward Street\n",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8078"
+    }
+  ],
+  "contact": {
+    "city": "Toronto",
+    "contactName": "Registrar Secretariat",
+    "country": "Canada",
+    "emailAddress": "RegistrarCCO@toronto.ca",
+    "locationName": "Toronto City Hall",
+    "postalCode": "M5H 2N2",
+    "province": "ON",
+    "streetAddress": "100 Queen Street"
+  },
+  "decisionBody": "Toronto and East York Community Council",
+  "eventList": [],
+  "noticeDate": 1796360400000,
+  "noticeDescription": "<p style=\"text-align: center;\"><strong>&nbsp; NOTICE OF APPLICATION(S)</strong></p>\n<p style=\"text-align: center;\"><strong>(Under the Planning Act)</strong></p>\n<p>&nbsp;</p>\n<p>The City has received the following application under the Planning Act:</p>\n<p>&nbsp;</p>\n<p><strong>TORONTO AND EAST YORK COMMUNITY COUNCIL AREA:</strong></p>\n<p>&nbsp;</p>\n<p>Application Number: 26 160909 STE 09 OZ</p>\n<p>The application proposes to amend the Official Plan to redesignate the site from Core Employment Areas to Mixed Use Areas.</p>\n<p>224-258 Wallace Avenue and 80-90 Ward Street</p>\n<p>Ward 9 &ndash; Davenport</p>\n<p>Camryn Chin, Planner at 416-392-9318 or <a href=\"mailto:Camryn.Chin@toronto.ca\">Camryn.Chin@toronto.ca</a>.</p>\n<p>&nbsp;</p>\n<p><strong>CONTACT INFORMATION&nbsp;</strong></p>\n<p>&nbsp;</p>\n<p>City Clerk, Attention: Registrar Secretariat</p>\n<p>Toronto City Hall, 2nd Floor West, 100 Queen Street West, Toronto, ON, M5H 2N2,&nbsp;</p>\n<p>Tel: 416-394-8101, Email: <a href=\"mailto:RegistrarCCO@toronto.ca\">RegistrarCCO@toronto.ca</a>.</p>\n<p>&nbsp;</p>\n<p><strong>BACKGROUND INFORMATION</strong></p>\n<p>&nbsp;</p>\n<p>Background information and materials regarding the above-listed proposals are available at <a href=\"http://www.toronto.ca/city-government/planning-development/application-information-centre/\">www.toronto.ca/city-government/planning-development/application-information-centre/</a>.</p>\n<p>&nbsp;</p>\n<p><strong>FURTHER INFORMATION</strong></p>\n<p>&nbsp;</p>\n<p>If you wish to receive notice regarding the progression of any of the proposed applications above, which include Official Plan amendment, proposed Draft Plan of Subdivision, Draft Plan of Common Elements Condominium, Vacant Land Condominium Application and/or proposed Zoning By-law amendment, you may make a request to the City Clerk, to the attention of the Registrar Secretariat, at the address or email noted above.&nbsp;</p>\n<p>&nbsp;</p>",
+  "noticeHeadingType": "Public Notice",
+  "noticeId": 8086,
+  "otherReferenceList": [],
+  "planningApplicationNumbers": [
+    "26 160909 STE 09 OZ"
+  ],
+  "signedBy": "John D. Elvidge, City Clerk",
+  "title": "Notice of Application - Under the Planning Act - 224-258 Wallace Avenue and 80-90 Ward Street",
+  "topics": [
+    "Planning > Complete application for an Official Plan Amendment"
+  ],
+  "uniqueMapUrl": [
+    "/nm/static/map-icon/7636.png"
+  ]
+}
