@@ -1,0 +1,51 @@
+{
+  "addressList": [
+    {
+      "city": "Toronto",
+      "country": "Canada",
+      "fullAddress": "1337 Queen Street West Toronto Ontario",
+      "latitudeCoordinate": "43.640832976",
+      "longitudeCoordinate": "-79.433921412",
+      "postalCode": "M6K 1L8",
+      "province": "Ontario",
+      "streetAddress": "1337 Queen Street West"
+    }
+  ],
+  "backgroundInformationList": [
+    {
+      "description": "Notice of Decision - 1337 Queen Street West",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8114"
+    }
+  ],
+  "contact": {
+    "city": "Toronto",
+    "contactName": "Registrar Secretariat",
+    "country": "Canada",
+    "emailAddress": "RegistrarCCO@toronto.ca",
+    "locationName": "Toronto City Hall",
+    "postalCode": "M5H 2N2",
+    "province": "ON",
+    "streetAddress": "100 Queen Street"
+  },
+  "decisionBody": "City Council",
+  "eventList": [],
+  "noticeDate": 1797310800000,
+  "noticeDescription": "<p style=\"text-align: center;\"><strong>IN THE MATTER OF THE ONTARIO HERITAGE ACT</strong></p>\n<p style=\"text-align: center;\"><strong>R.S.O. 1990, CHAPTER O.18 AND</strong></p>\n<p style=\"text-align: center;\"><strong>CITY OF TORONTO, PROVINCE OF ONTARIO</strong></p>\n<p style=\"text-align: center;\"><strong>1337 QUEEN STREET WEST</strong></p>\n<p style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>NOTICE OF DECISION</strong></span></p>\n<p>&nbsp;</p>\n<p>TAKE NOTICE that the Council of the City of Toronto on December 10, 2026, considered an application under Section 42 of the Ontario Heritage Act to alter, erect, demolish or remove, or permit the alteration, erection, demolition or removal of a building and/or structure on the Property included within a Heritage Conservation District designated under Part V of the Ontario Heritage Act for the Property municipally known as 1337 Queen Street West. &nbsp;</p>\n<p>&nbsp;</p>\n<p>The Decision of Council of the City of Toronto, among other matters, regarding the application under the Ontario Heritage Act is as follows:</p>\n<p>&nbsp;</p>\n<p>1. City Council approve the demolition of the non-contributing building and the erection of a new 16-storey mixed-use building at 1337 Queen Street West, in the Parkdale Main Street Heritage Conservation District in accordance with subsections 42(1) 4 and 42(1) 2 of the Ontario Heritage Act, and subject to the following conditions:</p>\n<p>&nbsp;</p>\n<ol style=\"list-style-type: lower-alpha;\">\n<li>That the replacement building for 1337 Queen Street West is constructed substantially in accordance with the plans and elevations prepared by LGA Architectural Partners dated September 25, 2026, on file with the Senior Manager, Heritage Planning. &nbsp;</li>\n</ol>\n<p><strong>IF YOU WISH TO APPEAL TO THE ONTARIO LAND TRIBUNAL:</strong></p>\n<p>&nbsp;</p>\n<p>Notice of an appeal of the decision of City Council on the application to alter, erect, demolish or remove a building and/or structure on the Property may be served on the City Clerk, Attention: Registrar Secretariat, City Clerk's Office, Toronto City Hall, 2nd Floor West, 100 Queen Street West, Toronto, Ontario, M5H 2N2.; Email: <a href=\"mailto:RegistrarCCO@toronto.ca\">RegistrarCCO@toronto.ca</a> within thirty (30) days of December 15, 2026, which is January 14, 2027.</p>\n<p>&nbsp;</p>\n<p><strong>A Notice of Appeal must:&nbsp;</strong></p>\n<p>&nbsp;</p>\n<p>(1) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;set out the reasons for the objection to the decision;</p>\n<p>(2) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;set out the reasons in support of the objection to the decision; and</p>\n<p>(3) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;be accompanied by the fee prescribed under the Ontario Land Tribunal Act, 2021, in the amount of $1,100 for each appeal payable by certified cheque or money order to the Minister of Finance, Province of Ontario.</p>\n<p>&nbsp;</p>\n<p>If you wish to appeal to the Ontario Land Tribunal (OLT) or request a fee reduction for an appeal, forms are available from the Ontario Land Tribunal website at <a href=\"https://olt.gov.on.ca/appeals-process/forms\">https://olt.gov.on.ca/appeals-process/forms</a>.&nbsp;&nbsp;</p>\n<p>&nbsp;</p>\n<p><strong>Who Can File An Appeal:</strong></p>\n<p>&nbsp;</p>\n<p>Only the owner of the Property may appeal the decision of Council of the City of Toronto to the Ontario Land Tribunal under Part V, Section 42 of the Ontario Heritage Act. The appeal may only be made where City Council has consented to an application to alter, erect, demolish or remove a building and/or structure on a Property with certain terms or conditions, or refuses the application to alter, erect, demolish or remove the building and/or structure on a Property.</p>\n<p>&nbsp;</p>\n<p><strong>Getting Additional Information:</strong></p>\n<p>&nbsp;</p>\n<p>Further information in respect of the Decision of Council of the City of Toronto on the matter is available from the City of Toronto at:</p>\n<p>&nbsp;</p>\n<p><a href=\"https://secure.toronto.ca/council/agenda-item.do?item=2027.TE1.4\">https://secure.toronto.ca/council/agenda-item.do?item=2027.TE1.4</a>.&nbsp;</p>\n<p>&nbsp;</p>",
+  "noticeHeadingType": "Public Notice",
+  "noticeId": 8119,
+  "otherReferenceList": [
+    {
+      "description": "2027.TE1.4 - 1337 Queen Street West - Demolition and New Construction on a Designated Heritage Property under Part V, Section 42 of the Ontario Heritage Act - Approval\n",
+      "url": "https://secure.toronto.ca/council/agenda-item.do?item=2027.TE1.4"
+    }
+  ],
+  "planningApplicationNumbers": [],
+  "signedBy": "John D. Elvidge, City Clerk",
+  "title": "Notice of Decision - 1337 Queen Street West",
+  "topics": [
+    "Heritage > Decision on demolition or removal of structure"
+  ],
+  "uniqueMapUrl": [
+    "/nm/static/map-icon/7629.png"
+  ]
+}
