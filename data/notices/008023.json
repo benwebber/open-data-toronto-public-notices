@@ -29,15 +29,13 @@
   ],
   "contact": {
     "city": "Toronto",
-    "contactName": "Scarborough Community Council",
+    "contactName": "Registrar Secretariat",
     "country": "Canada",
-    "emailAddress": "scc@toronto.ca",
-    "fax": "416-392-2980",
-    "locationName": "Scarborough Civic Centre",
-    "phone": "416-397-4579",
-    "postalCode": "M1P 4N7",
-    "province": "Ontario",
-    "streetAddress": "150 Borough Drive"
+    "emailAddress": "RegistrarCCO@toronto.ca",
+    "locationName": "Toronto City Hall",
+    "postalCode": "M5H 2N2",
+    "province": "ON",
+    "streetAddress": "100 Queen Street"
   },
   "eventList": [],
   "noticeDate": 1794546000000,
