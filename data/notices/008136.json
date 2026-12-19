@@ -1,0 +1,61 @@
+{
+  "addressList": [
+    {
+      "city": "Toronto",
+      "country": "Canada",
+      "fullAddress": "Brandon Avenue & Dufferin Street Toronto Ontario",
+      "latitudeCoordinate": "43.670433512",
+      "longitudeCoordinate": "-79.439863932",
+      "majorIntersection": "Brandon Avenue & Dufferin Street",
+      "province": "Ontario"
+    },
+    {
+      "city": "Toronto",
+      "country": "Canada",
+      "fullAddress": "Geary Avenue & Dufferin Street Toronto Ontario",
+      "latitudeCoordinate": "43.669502595",
+      "longitudeCoordinate": "-79.439465609",
+      "majorIntersection": "Geary Avenue & Dufferin Street",
+      "province": "Ontario"
+    }
+  ],
+  "backgroundInformationList": [
+    {
+      "description": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane west of Dufferin Street, extending between Brandon Avenue and Geary Avenue",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8147"
+    }
+  ],
+  "contact": {
+    "city": "Toronto",
+    "contactName": "Toronto and East York Community Council",
+    "country": "Canada",
+    "emailAddress": "teycc@toronto.ca",
+    "fax": "416-392-2980",
+    "locationName": "Toronto City Hall, 2nd Floor",
+    "phone": "416-392-7033",
+    "postalCode": "M5H 2N2",
+    "province": "Ontario",
+    "streetAddress": "100 Queen Street"
+  },
+  "decisionBody": "Toronto and East York Community Council",
+  "eventList": [],
+  "noticeDate": 1797570000000,
+  "noticeDescription": "<p style=\"text-align: center;\">CITY OF TORONTO</p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify;\">NOTICE IS GIVEN THAT THE CITY OF TORONTO WILL CONSIDER WHETHER TO PASS A BY-LAW TO AUTHORIZE THE NAMING OF PUBLIC LANE IN THE TORONTO AND EAST YORK COMMUNITY COUNCIL AREA</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\">CITY OF TORONTO ACT, 2006 - PUBLIC NOTICE</p>\n<p style=\"text-align: center;\">&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"text-decoration: underline;\">TORONTO AND EAST YORK COMMUNITY COUNCIL AREA</span></p>\n<p>&nbsp;</p>\n<p>To consider a proposal to name a public lane located west of Dufferin Street, extending between Brandon Avenue and Geary Avenue &ldquo;Mike Muraca Lane&rdquo;.</p>\n<p>&nbsp;</p>\n<p>At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.</p>\n<p>&nbsp;</p>\n<p>This meeting of the Toronto and East York Community Council will be held with members participating in person and remotely, and the proceedings will be conducted publicly.</p>\n<p>&nbsp;</p>\n<p>To view the plan showing the lands to be affected and to obtain additional information, please review item TE2.4 on the Community Council agenda at <a href=\"https://secure.toronto.ca/council/agenda-item.do?item=2027.TE2.4\">https://secure.toronto.ca/council/agenda-item.do?item=2027.TE2.4</a></p>\n<p>&nbsp;</p>\n<p><strong>To make a presentation and/or submit comments to the Toronto and East York Community Council</strong></p>\n<p>You can request to speak/submit comments directly on the Item by accessing it here <a href=\"https://secure.toronto.ca/council/agenda-item.do?item=2027.TE2.4\">https://secure.toronto.ca/council/agenda-item.do?item=2027.TE2.4</a> and then select &ldquo;Request to Speak&rdquo; and/or &ldquo;Submit Comments&rdquo; button(s) to launch the online submission form. &nbsp;You may present on the Item to the Community Council in person or by video conference. You will have 5 minutes to make your presentation, unless the Community Council decides otherwise.</p>\n<p>&nbsp;</p>\n<p>Please submit your requests to speak and/or comments by <strong>12:00 p.m. the business day before the meeting.</strong>&nbsp;</p>\n<p>&nbsp;</p>\n<p>Special Assistance for Members of the Public: &nbsp;City staff can arrange for special assistance with some advance notice. If you need special assistance, please call 416-392-7033, TTY 416-338-0889 or e-mail teycc@toronto.ca.</p>\n<p>&nbsp;</p>\n<p><strong>Notice to people writing or making presentations to the Toronto and East York Community Council:</strong> The City of Toronto Act, 2006 and the City of Toronto Municipal Code authorize the City of Toronto to collect any personal information in your communication or presentation to City Council or its committees. The City collects this information to enable it to make informed decisions on the relevant issue(s). If you are submitting letters, presentations, or other communications to the City, you should be aware that your name, your comments and the fact that you communicated with the City will become part of the public record and will appear on the City&rsquo;s website. The City will also make your communication and any personal information in it &ndash; such as your postal address, telephone number or e-mail address &ndash; available to the public, unless you expressly request the City to remove it.</p>\n<p>&nbsp;</p>\n<p>Many Committee, Board, and Advisory Body meetings are broadcast live over the internet for the public to view. If you speak at the meeting you will appear in the video broadcast. Video broadcasts are archived and continue to be publicly available.</p>\n<p>&nbsp;</p>",
+  "noticeHeadingType": "Public Notice",
+  "noticeId": 8136,
+  "otherReferenceList": [
+    {
+      "description": "2027.TE2.4 - Naming of an existing Public Lane west of Dufferin Street, extending between Brandon Avenue and Geary Avenue",
+      "url": "https://secure.toronto.ca/council/agenda-item.do?item=2027.TE2.4"
+    }
+  ],
+  "planningApplicationNumbers": [],
+  "signedBy": "John D. Elvidge, City Clerk",
+  "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane west of Dufferin Street, extending between Brandon Avenue and Geary Avenue ",
+  "topics": [
+    "Transportation > Intention to name a road or highway"
+  ],
+  "uniqueMapUrl": [
+    "/nm/static/map-icon/7635.png"
+  ]
+}

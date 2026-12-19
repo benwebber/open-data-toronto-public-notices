@@ -1,0 +1,66 @@
+{
+  "addressList": [
+    {
+      "city": "Toronto",
+      "country": "Canada",
+      "fullAddress": "805 Wellington Street West Toronto Ontario",
+      "latitudeCoordinate": "43.640793833",
+      "longitudeCoordinate": "-79.410078363",
+      "postalCode": "M5V 1G8",
+      "province": "Ontario",
+      "streetAddress": "805 Wellington Street West"
+    },
+    {
+      "city": "Toronto",
+      "country": "Canada",
+      "fullAddress": "805A Wellington Street West Toronto Ontario",
+      "latitudeCoordinate": "43.640720966",
+      "longitudeCoordinate": "-79.410864163",
+      "province": "Ontario",
+      "streetAddress": "805A Wellington Street West"
+    },
+    {
+      "city": "Toronto",
+      "country": "Canada",
+      "fullAddress": "53 Strachan Avenue Toronto Ontario",
+      "latitudeCoordinate": "43.640626839",
+      "longitudeCoordinate": "-79.411102548",
+      "province": "Ontario",
+      "streetAddress": "53 Strachan Avenue"
+    }
+  ],
+  "backgroundInformationList": [
+    {
+      "description": "Notice of Intention to Remove a Holding Symbol (H) from Zoning By-law 1246-2026 - 805 and 805A Wellington Street West and 53 Strachan Avenue",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8139"
+    }
+  ],
+  "contact": {
+    "city": "Toronto",
+    "contactName": "Registrar Secretariat",
+    "country": "Canada",
+    "emailAddress": "RegistrarCCO@toronto.ca",
+    "locationName": "Toronto City Hall",
+    "postalCode": "M5H 2N2",
+    "province": "ON",
+    "streetAddress": "100 Queen Street"
+  },
+  "eventList": [],
+  "noticeDate": 1797570000000,
+  "noticeDescription": "<p style=\"text-align: center;\">NOTICE OF INTENTION TO REMOVE A HOLDING SYMBOL (H) FROM ZONING BY-LAW 1246-2026</p>\n<p style=\"text-align: center;\">(Under the Planning Act)</p>\n<p style=\"text-align: center;\">&nbsp;</p>\n<p>The City has received the following application under Section 36 of the <em>Planning Act</em>:</p>\n<p>&nbsp;</p>\n<p><strong>Application Number:</strong> 26 266149 STE 10 OZ&nbsp;</p>\n<p>&nbsp;<strong>Address:</strong> 805 and 805A Wellington Street West and 53 Strachan Avenue&nbsp;</p>\n<p><strong>Ward:</strong> Ward 10 - Spadina-Fort York&nbsp;</p>\n<p><strong>Contact:</strong> Sue McAlpine, Senior Planner, Community Planning at 416-392-7622, by e-mail at <a href=\"mailto:Susan.Mcalpine@toronto.ca\">Susan.Mcalpine@toronto.ca</a>&nbsp; or by address to 18th Floor East Tower, City Hall, 100 Queen Street West, Toronto, ON, M5H 2N2.</p>\n<p>&nbsp;</p>\n<p><strong>DESCRIPTION</strong></p>\n<p>&nbsp;</p>\n<p>The application proposes to amend Zoning By-law 1246-2026 to remove the holding symbol (H) to permit a residential building of up to 8-storeys (26.5 metres) in height, containing 81 supportive housing dwelling units and associated office and support service spaces at 805 and 805A Wellington Street West and 53 Strachan Avenue. The location where the holding symbol (H) would be removed is noted on the map below.</p>\n<p>&nbsp;</p>\n<p>Detailed information about the proposal, including background information and materials may be made available for review by contacting the Planner noted above or by visiting the City of Toronto&rsquo;s <a href=\"https://www.toronto.ca/city-government/planning-development/application-information-centre\">https://www.toronto.ca/city-government/planning-development/application-information-centre</a>.&nbsp; &nbsp;</p>\n<p>&nbsp;</p>\n<p><strong>MAKE YOUR VIEWS KNOWN</strong></p>\n<p>&nbsp;</p>\n<p>You may send written comments by mail or email to the Community Planner noted under Contact. Your written comments must be submitted no later than <strong>January 4, 2027</strong>, to be considered by the Executive Director, Development Review or their designate, Director, Community Planning, South District. A decision by the Executive Director, Development Review or their designate as to whether to remove the holding symbol (H) will occur no earlier than <strong>January 19, 2027</strong>.&nbsp;</p>\n<p>&nbsp;</p>\n<p><strong>Notice to people writing to the City</strong>: The <em>City of Toronto Act, 2006</em>, the <em>Planning Act</em>, and the City of Toronto Municipal Code authorize the City of Toronto to collect any personal information in your communication to the City.</p>\n<p>&nbsp;</p>\n<p>The City collects this information to enable it to make informed decisions on the relevant issue(s). &nbsp;If you are submitting letters, e-mails, or other communications to the City, you should be aware that your name and the fact that you communicated with the City will become part of the public record and will appear on the City's website. The City will also make your communication and any personal information in it - such as your postal address, telephone number or e-mail address - available to the public, unless you expressly request the City to remove it.</p>\n<p>&nbsp;</p>\n<p>An online version of this Notice is available at <a href=\"https://secure.toronto.ca/nm/notices/current.do\">https://secure.toronto.ca/nm/notices/current.do</a>.&nbsp;</p>\n<p>&nbsp;</p>",
+  "noticeHeadingType": "Public Notice",
+  "noticeId": 8128,
+  "otherReferenceList": [],
+  "planningApplicationNumbers": [
+    "26 266149 STE 10 OZ "
+  ],
+  "signedBy": "John D. Elvidge, City Clerk",
+  "title": "Notice of Intention to Remove a Holding Symbol (H) from Zoning By-law 1246-2026 - 805 and 805A Wellington Street West and 53 Strachan Avenue ",
+  "topics": [
+    "Planning > Complete application for Zoning By-law Amendment",
+    "Planning > Intention to remove a Holding Symbol"
+  ],
+  "uniqueMapUrl": [
+    "/nm/static/map-icon/7636.png"
+  ]
+}
